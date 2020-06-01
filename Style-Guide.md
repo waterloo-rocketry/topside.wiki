@@ -14,7 +14,7 @@ Generally, commit messages should follow guidelines laid out by Chris Beams [her
 * Pull requests should be squashed and merged to be added as commits to master. If the PR pertains to code inside the `topside/` directory (_not_ the main repo), the commit message should be of the form `<subsystem>: <Commit message>`, where `subsystem` is the folder that the code is relevant to. `Commit message` is the commit message as normal, following regular message guidelines (capital first letter, no period, etc). 
 
     An example commit message could be `plumbing: Add solving algorithm`, for a PR that affects code inside the `topside/plumbing/` directory.
-    Commit messages for code outside the `topside/` directory don't need to follow this format. This is mainly to ensure that changes are immediately recognizable reading commit messages from the top level of the directory.
+    Commit messages for code outside the `topside/` directory don't need to follow this format. This is mainly to ensure that changes are immediately recognizable reading commit messages from the top level of the repository.
 * Version increments are done as standalone PRs. The commit message takes the form `Designate <version> release` (where `version` is the version), for example `Designate 0.2.0 release`. We add GitHub tags on these commits as well (for example, `v0.2.0`); these are visible under the `releases` tab. 
 
     The workflow for incrementing a version is to upload to TestPyPi, create the PR, merge to master, then upload to actual PyPi. Steps for doing so are located [here](https://packaging.python.org/tutorials/packaging-projects/).
