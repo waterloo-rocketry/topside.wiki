@@ -7,6 +7,6 @@ Welcome to Topside! To get started, follow these steps:
 
 You should now be ready to start developing!
 
-To run unit tests: `pytest`
-To launch the Topside application: `python main.py`
-To build a standalone application: `./tools/build_pyinstaller.sh`. The resulting executable will be at `dist/Topside/Topside.exe` (on Windows).
+* To run unit tests: `pytest`
+* To launch the Topside application: `python main.py`
+* To build a standalone application: `./tools/build_pyinstaller.sh`. The resulting executable will be at `dist/Topside/Topside.exe` (on Windows).
