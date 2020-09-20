@@ -1,1 +1,1 @@
-Welcome to the topside wiki! If you're looking to contribute, check out our contributing guide [here](https://github.com/waterloo-rocketry/topside/wiki/Style-Guide) and the style guide [here](https://github.com/waterloo-rocketry/topside/wiki/Style-Guide).
+Welcome to the Topside wiki! If you're looking to contribute, check out our contributing guide [here](https://github.com/waterloo-rocketry/topside/wiki/Style-Guide) and the style guide [here](https://github.com/waterloo-rocketry/topside/wiki/Style-Guide).
